@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {"description":"会议纪要：项目例会、讨论结论和待办","examples":["产品评审周会讨论登录页上线顺序，周五跟进验收。","例会决定先修复表单问题，周四同步进度。","项目会议纪要，记录会上待办和负责人。"]},
+    {"description":"技术排查：代码、报错、接口和故障排查","examples":["网关访问接口返回 502，日志提示上游连接超时。","排查服务故障，数据库查询超时导致请求失败。","分析接口调用异常，核对日志、错误码和配置。"]},
+    {"description":"生活记录：采购清单、日常安排和家庭事务","examples":["去超市采购牛奶和面包，下午取快递。","下班买蔬菜水果，晚上去驿站取包裹。","本周家里需要买鸡蛋、纸巾和牛奶。"]}
+  ],
+  "cases":[
+    {"label":"接口超时","title":"","note":"接口返回 500，日志报数据库连接超时。","expected":1},
+    {"label":"项目例会","title":"","note":"项目例会决定先修登录问题，负责人周五发进度。","expected":0},
+    {"label":"日常采购","title":"","note":"下班后买牛奶鸡蛋，晚上记得取快递。","expected":2},
+    {"label":"缺少合适目录","title":"","note":"海边灯塔旁的岩层形成于古老的火山活动。","expected":null},
+    {"label":"文档信息不足","title":"","note":"下周把这个事情过一下，等材料到齐再说。","expected":null},
+    {"label":"只有表情","title":"","note":"😀🤔🚇🎉","folders":[{"description":"😀","examples":[]},{"description":"技术排查：网络","examples":[]}],"expected":null},
+    {"label":"词表未收录的字符","title":"","note":"𐤀𐤁𐤂𐤃","folders":[{"description":"😀","examples":[]},{"description":"技术排查：网络","examples":[]}],"expected":null}
+  ]
+}

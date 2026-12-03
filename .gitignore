@@ -1,0 +1,7 @@
+target/
+__pycache__/
+.venv/
+models/
+dist/
+training/data/
+training/packed/

@@ -1,0 +1,10 @@
+[package]
+name = "jotiva-cascade"
+version = "0.1.1"
+edition = "2021"
+description = "Offline document filing suggestions with external model data"
+include = ["/src/**", "/README.md", "/EVALUATION.md", "/LICENSE-model2vec.txt", "/THIRD_PARTY_NOTICES.md", "/tools/preview.py", "/tools/preview.html", "/examples/filing-cases.json"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

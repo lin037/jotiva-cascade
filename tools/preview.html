@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>端侧归档试用</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    font: 15px/1.55 system-ui, sans-serif;
+    --ground: light-dark(#f1f3f7,#171b22);
+    --panel: light-dark(#fff,#232832);
+    --line: light-dark(#d3d9e3,#454d5c);
+    --muted: light-dark(#4c586a,#bac3d0);
+    --accent: light-dark(#284b83,#aac9fd);
+    --on-accent: light-dark(#fff,#1c2b45);
+    background: var(--ground);
+    color: light-dark(#172236,#e8edf6);
+  }
+  * { box-sizing: border-box }
+  body { margin: 0 }
+  main { max-width: 980px; margin: 36px auto; padding: 0 20px }
+  h1, h2, p { margin: 0 }
+  h1 { font-size: 1.7rem; letter-spacing: -.025em }
+  h2 { font-size: 1.08rem }
+  header p, small { color: var(--muted) }
+  form { display: grid; gap: 14px; margin-top: 22px }
+  .preset, .columns, .actions, .folder-row, .panel-heading { display: flex; gap: 12px }
+  .preset, .actions, .folder-row, .panel-heading { align-items: center }
+  .columns > section { flex: 1; min-width: 0 }
+  section, .result { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 17px }
+  .document { display: grid; gap: 6px }
+  .document label, .folder label { margin-top: 6px }
+  .panel-heading { justify-content: space-between }
+  input, textarea, button, select {
+    font: inherit;
+    color: inherit;
+    background: var(--ground);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 6px 9px;
+  }
+  textarea { resize: vertical; min-height: 72px }
+  .document textarea { min-height: 148px }
+  .document input, .document textarea, .folder input, .folder textarea { width: 100% }
+  .folder { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line) }
+  .folder-row input { min-width: 0; flex: 1 }
+  .folder-row button { flex: none; white-space: nowrap }
+  select {
+    appearance: none;
+    padding-inline-end: 27px;
+    background-image:
+      linear-gradient(45deg, transparent 42%, var(--muted) 44% 56%, transparent 58%),
+      linear-gradient(135deg, transparent 42%, var(--muted) 44% 56%, transparent 58%);
+    background-repeat: no-repeat;
+    background-position: right 15px center, right 11px center;
+    background-size: 4px 4px;
+  }
+  .folder details { margin-top: 5px; color: var(--muted) }
+  summary, button, select { cursor: pointer }
+  button:disabled { opacity: .55; cursor: default }
+  .primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); padding-inline: 16px }
+  .actions { justify-content: space-between; flex-wrap: wrap }
+  .result { display: grid; gap: 4px }
+  .result[hidden] { display: none }
+  #answer { font-size: 1.2rem; font-weight: 650 }
+  @media (max-width: 690px) {
+    main { margin-block: 20px }
+    .columns { flex-direction: column }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>端侧归档试用</h1>
+    <p>用示例或自己的文档试跑模型。试用在本机执行，只显示归档建议。</p>
+  </header>
+  <form id="preview">
+    <div class="preset">
+      <label for="sample">试用示例</label>
+      <select id="sample"></select>
+    </div>
+    <div class="columns">
+      <section class="document">
+        <h2>文档</h2>
+        <label for="title">标题（可选）</label>
+        <input id="title" maxlength="250" type="text">
+        <label for="note">正文</label>
+        <textarea id="note" maxlength="12000" required></textarea>
+        <small>模型读取标题与正文合计前 6,000 个字符。</small>
+      </section>
+      <section>
+        <div class="panel-heading">
+          <h2>候选目录</h2>
+          <button type="button" id="add">添加目录</button>
+        </div>
+        <p><small>为每个目录写清收录范围。可选几篇已归档的代表性文档作为参考，每个目录最多使用 3 篇。</small></p>
+        <div id="folders"></div>
+      </section>
+    </div>
+    <div class="actions">
+      <label><input id="use-examples" type="checkbox" checked> 使用参考文档</label>
+      <button class="primary" id="run" type="submit" disabled>查看归档建议</button>
+    </div>
+    <section class="result" id="result" role="status" aria-live="polite" hidden>
+      <h2>归档建议</h2>
+      <p id="answer"></p>
+      <small id="reference"></small>
+    </section>
+  </form>
+  <template id="folder-template">
+    <div class="folder">
+      <div class="folder-row">
+        <input class="description" type="text" maxlength="400" required aria-label="目录名称与用途" placeholder="例如 技术排查：报错与故障排查">
+        <button type="button" class="remove">移除</button>
+      </div>
+      <details>
+        <summary>参考文档（可选）</summary>
+        <textarea aria-label="参考文档，每行一篇摘录" placeholder="每行粘贴一篇已归档文档的正文摘录，取前 3 条。" maxlength="18000"></textarea>
+      </details>
+    </div>
+  </template>
+</main>
+<script>
+const get = id => document.getElementById(id);
+const form = get("preview");
+const sample = get("sample");
+const folders = get("folders");
+const result = get("result");
+const answer = get("answer");
+const reference = get("reference");
+const run = get("run");
+const useExamples = get("use-examples");
+let fixture;
+let revision = 0;
+let edited = false;
+
+function clearResult() {
+  revision++;
+  result.hidden = true;
+}
+
+function addFolder(description = "", examples = []) {
+  const row = get("folder-template").content.firstElementChild.cloneNode(true);
+  row.querySelector("input").value = description;
+  row.querySelector("textarea").value = examples.join("\n");
+  row.querySelector(".remove").onclick = () => {
+    row.remove();
+    edited = true;
+    clearResult();
+  };
+  folders.append(row);
+}
+
+function chooseCase() {
+  const selected = fixture.cases[sample.value];
+  get("title").value = selected.title;
+  get("note").value = selected.note;
+  folders.replaceChildren();
+  for (const {description, examples} of selected.folders ?? fixture.folders) addFolder(description, examples);
+  edited = false;
+  clearResult();
+}
+
+form.addEventListener("input", event => {
+  if (event.target !== useExamples && event.target !== sample) edited = true;
+  clearResult();
+});
+sample.addEventListener("change", chooseCase);
+get("add").onclick = () => {
+  if (folders.childElementCount >= 254) return;
+  addFolder();
+  folders.lastElementChild.querySelector("input").focus();
+  edited = true;
+  clearResult();
+};
+form.onsubmit = async event => {
+  event.preventDefault();
+  const request = { title: get("title").value, note: get("note").value, folders: [], support: [] };
+  for (const folder of folders.children) {
+    request.folders.push(folder.querySelector("input").value.trim());
+    request.support.push(useExamples.checked ? folder.querySelector("textarea").value.split("\n")
+      .map(line => line.trim()).filter(Boolean).slice(0, 3) : []);
+  }
+  const current = ++revision;
+  run.disabled = true;
+  reference.textContent = "";
+  answer.textContent = "正在分析…";
+  result.hidden = false;
+  try {
+    const response = await fetch("/suggest", {
+      method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(request),
+    });
+    const data = await response.json();
+    if (current !== revision) return;
+    if (!response.ok) throw new Error(data.error);
+    const label = index => index === null ? "暂不推荐" : request.folders[index];
+    answer.textContent = label(data.index);
+    if (!edited) reference.textContent = `示例预期 · ${label(fixture.cases[sample.value].expected)}`;
+  } catch (error) {
+    if (current === revision) answer.textContent = error.message || "无法运行模型。";
+  } finally {
+    run.disabled = false;
+  }
+};
+
+fetch("/examples").then(response => response.json()).then(data => {
+  fixture = data;
+  data.cases.forEach(({label}, index) => sample.add(new Option(label, index)));
+  chooseCase();
+  run.disabled = false;
+}).catch(() => {
+  answer.textContent = "无法读取试用示例。";
+  result.hidden = false;
+});
+</script>
+</body>
+</html>
