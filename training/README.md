@@ -91,5 +91,8 @@ mkdir -p dist
 python3 tools/package_model.py \
   --model-dir training/packed \
   --version 0.1.1 \
-  --output dist/jotiva-cascade-model-0.1.1.zip
+  --output dist/jotiva-cascade-model-0.1.1.zip \
+  --release-metadata dist/jotiva-cascade-release.json
 ```
+
+将 ZIP 和 `jotiva-cascade-release.json` 一起上传到同版本的 GitHub Release。

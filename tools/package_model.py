@@ -20,7 +20,16 @@ def main():
     parser.add_argument("--include-technical", action="store_true", help="Include the MDN-derived technical policy")
     parser.add_argument("--version", required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--release-metadata", type=Path,
+        help="Write the public update metadata for a general-model GitHub Release",
+    )
     args = parser.parse_args()
+    if args.release_metadata:
+        if args.include_technical:
+            parser.error("Jotiva releases support the general model only")
+        if args.output.name != f"jotiva-cascade-model-{args.version}.zip":
+            parser.error("use jotiva-cascade-model-<version>.zip for release assets")
     files = {name: args.model_dir / name for name in MODEL_FILES}
     if args.include_technical:
         files["tech-policy.json"] = args.model_dir / "tech-policy.json"
@@ -42,7 +51,20 @@ def main():
             with path.open("rb") as source, archive.open(info, "w") as destination:
                 shutil.copyfileobj(source, destination)
     with args.output.open("rb") as stream:
-        print(hashlib.file_digest(stream, "sha256").hexdigest(), args.output)
+        digest = hashlib.file_digest(stream, "sha256").hexdigest()
+    print(digest, args.output)
+    if args.release_metadata:
+        release = {
+            "tag_name": f"v{args.version}",
+            "assets": [{
+                "name": args.output.name,
+                "size": args.output.stat().st_size,
+                "digest": f"sha256:{digest}",
+            }],
+        }
+        with args.release_metadata.open("x", encoding="utf-8") as stream:
+            json.dump(release, stream, indent=2)
+            stream.write("\n")
 
 
 if __name__ == "__main__":

@@ -271,12 +271,13 @@ fn main() -> std::io::Result<()> {
 
 ```sh
 mkdir -p dist
-python3 tools/package_model.py --version 0.1.1 --output dist/jotiva-cascade-model-0.1.1.zip
+python3 tools/package_model.py --version 0.1.1 --output dist/jotiva-cascade-model-0.1.1.zip \
+  --release-metadata dist/jotiva-cascade-release.json
 ```
 
 - 默认仅打包通用模型（`lex.bin`、`prefix.bin`、`ids.bin`、`center.bin`、`whiten.bin`、`policy.json` 及第三方声明），输出含逐文件大小与 SHA-256 的 `manifest.json`。
 - 可选技术策略（`tech-policy.json`）需显式传入 `--include-technical`；因该策略基于 MDN 文档（CC BY-SA 2.5+）拟合，公开发行前须独立确认其分发与署名合规条件。
-- 将通用 ZIP 附到同版本的稳定 GitHub Release（标签 `vX.Y.Z`）。Jotiva 使用发布元数据中的 SHA-256 校验下载，并在校验包内文件和加载模型成功后切换。更新失败时仍可使用原先安装的模型。
+- 将通用 ZIP 和 `jotiva-cascade-release.json` 附到同版本的稳定 GitHub Release（标签 `vX.Y.Z`）。匿名 API 触发限流时，Jotiva 读取同一 Release 的 JSON 资产。Jotiva 使用发布元数据中的 SHA-256 校验下载，并在校验包内文件和加载模型成功后切换。更新失败时仍可使用原先安装的模型。
 
 ## 许可与声明
 
