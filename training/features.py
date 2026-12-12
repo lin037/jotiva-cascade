@@ -12,6 +12,16 @@ from paths import PACKED, command
 cache = {}
 
 
+def check_array_math():
+    # Regression probe for an incompatible CPython 3.14 + NumPy 2.2 build.
+    # Large, locally owned arrays were being reused while still live.
+    a = np.full(65536, 2.)
+    b = np.full(65536, 3.)
+    results = [a + b, a + b, a + .5 * b]
+    if a[0] != 2 or b[0] != 3 or [r[0] for r in results] != [5., 5., 3.5]:
+        raise RuntimeError("Array arithmetic modified its inputs. Install training/requirements-compact.txt")
+
+
 def enc(texts):
     missing = list(dict.fromkeys(text for text in texts if text not in cache))
     if missing:

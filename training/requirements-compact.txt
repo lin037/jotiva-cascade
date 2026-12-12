@@ -1,0 +1,5 @@
+-r requirements.txt
+# Extra dependencies for the offline teacher and the compact policy fit.
+torch>=2.6,<3
+transformers>=4.48,<5
+scipy>=1.11,<2

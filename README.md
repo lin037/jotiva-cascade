@@ -4,7 +4,15 @@
 
 给定一篇文档（标题 + 正文）与一组候选目录（目录用途描述 + 可选的少量参考文档），模型在本地内存中完成多语种语义匹配并推荐最合适的归档目录；当证据不足或不存在合适目录时，主动返回「暂不推荐」（`null`），避免误归档。
 
-> **首个公开模型版本为 `v0.1.1`**。在支持本地模型的 Jotiva 版本中，打开「设置 → AI 智能归档 → 本地模型」，下载后保存设置即可离线使用。模型权重通过 [GitHub Releases](https://github.com/lin037/jotiva-cascade/releases) 单独分发，也可在本地通过浏览器、CLI 或 Rust 库试用。
+**[下载通用模型 v0.1.2](https://github.com/lin037/jotiva-cascade/releases/tag/v0.1.2)**　[版本记录](CHANGELOG.md) · [评测与局限](evaluation/0.1.2/README.md) · [离线交互报告](evaluation/0.1.2/report.html) · [复训方法](training/README.md)
+
+在支持本地模型的 Jotiva 版本中，打开「设置 → AI 智能归档 → 本地模型」下载或检查更新，保存后即可离线使用。通用模型 v0.1.2 兼容 0.1.1 推理程序。模型和推理程序独立版本管理。
+
+## v0.1.2 通用模型
+
+模型包为 20.36 MiB，较上一版缩小 20.30%。同机测试的峰值内存中位数从 34.66 MiB 降至 26.50 MiB。仅提供文件夹名称时，50 条合成中文短笔记中正确推荐从 19 条增至 36 条。文件夹可以为空，无需按目录单独训练。
+
+对于两到五个字的短语，如果没有合适目录，新版更容易误推。建议为相近目录写明用途，并在移动文档前确认推荐结果。
 
 ---
 
@@ -23,7 +31,7 @@
 
 ---
 
-## 工作原理
+## 工作原理（以原版 100,000 词条模型为例）
 
 引擎没有依赖重型 Transformer 在线前向计算，而是采用 **静态子词量化编码 + 白化度量投影 + 少样本特征排序 + 双门控拒识** 的四段式端侧流水线：
 
@@ -48,12 +56,18 @@ flowchart LR
 
 ### 1. 准备模型参数
 
-仓库源码通过 `.gitignore` 排除了 `models/`，首次克隆后需要通过以下任一方式准备 `models/local/`：
+模型权重通过 GitHub Releases 分发。首次克隆后，在仓库根目录使用 Python 3.11+ 和 Rust 校验新包。以下命令会创建 `models/local`，若该目录已有模型，请将解包位置换成新目录，并在试用时通过 `--model-dir` 指向它。
 
-- **方式 A（推荐，直接试用）**：从 [GitHub Releases](https://github.com/lin037/jotiva-cascade/releases/latest) 下载 `jotiva-cascade-model-0.1.1.zip`，校验 SHA-256 后解压至 `models/local/`。
-- **方式 B（完全从零复现）**：参考 [training/README.md](training/README.md)，从公开底座与公开语料重新生成权重（生成在 `training/packed/`，可复制到 `models/local/` 或通过 `--model-dir` 指定）。
+```sh
+cargo build --release --locked
+base=https://github.com/lin037/jotiva-cascade/releases/download/v0.1.2
+work="$(mktemp -d)"
+curl -fL "$base/jotiva-cascade-model-0.1.2.zip" -o "$work/jotiva-cascade-model-0.1.2.zip"
+curl -fL "$base/jotiva-cascade-release.json" -o "$work/jotiva-cascade-release.json"
+python3 training/check_package.py "$work/jotiva-cascade-model-0.1.2.zip" --extract models/local
+```
 
-> 若本工作副本已包含 `models/local/`，可直接跳过此步进入试用。
+下载包的 SHA-256 应与[版本记录](CHANGELOG.md)一致。验证脚本还会检查包内文件和索引推理结果。自行训练可参考[训练与评测说明](training/README.md)。
 
 ### 2. 在浏览器中交互试用
 
@@ -65,7 +79,7 @@ python3 tools/preview.py
 
 打开终端打印的本机地址（仅监听 `127.0.0.1`），所有推理均在本地执行：
 - 选择内置案例 **「接口超时」** 并点击 **「查看归档建议」**，模型会推荐 **「技术排查」**。
-- 取消勾选 **「使用参考文档」** 再次尝试，当前三参考策略会保守地给出 **「暂不推荐」**。
+- 取消勾选 **「使用参考文档」** 再次尝试。原版 0.1.1 在这条用例中返回 **「暂不推荐」**，0.1.2 在无参考时也能推荐 **「技术排查」**。
 - 可自由编辑标题、正文、目录用途、每目录参考文档，或移除正确目录观察模型是否成功拒识。
 
 ### 3. 一键重放合成回归集
@@ -88,9 +102,9 @@ python3 tools/preview.py --evaluate
 
 ---
 
-## 数据说明与请求示例
+## 原版数据说明与通用请求示例
 
-本项目的训练、校准与评测均使用公开可复现数据集，并严格隔离训练类别与评测类别（详见 [EVALUATION.md](EVALUATION.md) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）：
+下表记录旧版基线。0.1.2 增加跨领域意图、自编笔记、分主题词汇和短文本评测，具体划分见[新模型评测说明](evaluation/0.1.2/README.md)。数据来源见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 | 阶段 | 数据集 / 来源 | 用途 |
 | --- | --- | --- |
@@ -162,7 +176,7 @@ python3 tools/preview.py --evaluate
   - 目标目录被移除时：正确拒识 `177`、误推荐 `9` → **缺失正确拒识率 95.2%**（误推率 4.8%）
   - 综合准确决策率：**72.0%**（`268 / 372`），综合精确率：**90.1%**
 
-> **当前适用范围与局限**：当前版本采用偏向高精度、低误推的保守策略，在**目录用途清晰且每目录有 1–3 篇参考文档**时表现最稳健；对于完全没有参考文档的新建目录覆盖率偏低。在正式接入 Jotiva 产品前，仍需补充真实脱敏的 Markdown 笔记评测集，并重点评估空目录冷启动与语义重叠目录场景。
+> **旧版适用范围与局限**　0.1.0 策略偏保守，空目录覆盖率较低。本仓库的合成笔记及公开语料无法代表真实用户的完整笔记库。
 
 ---
 
@@ -250,14 +264,15 @@ fn main() -> std::io::Result<()> {
 .
 ├── src/                    # 纯 Rust 端侧推理引擎（模型加载、编码、分类、索引、CLI）
 ├── tests/                  # 不依赖外部权重的集成测试（使用迷你合成模型验证全链路）
-├── examples/               # 浏览器试用与功能回归用例（filing-cases.json）
+├── examples/               # 浏览器试用、短文本、个人目录及功能回归用例
+├── evaluation/0.1.2/       # 新旧模型对照报告与实测数据
 ├── tools/
 │   ├── preview.py          # 本地浏览器试用服务 & 回归重放脚本
 │   ├── preview.html        # 单页交互试用界面
 │   └── package_model.py    # 按固定清单打包模型资产并生成 manifest.json + SHA-256
 ├── training/               # 数据拉取、词表量化打包、投影/策略训练与公开语料评测脚本
 ├── models/local/           # 本地工作副本的模型权重目录（被 .gitignore 排除，不入库）
-├── EVALUATION.md           # 详细数据说明、评测结果与完整复现手册
+├── EVALUATION.md           # 0.1.0 历史基线
 ├── THIRD_PARTY_NOTICES.md  # 上游模型与语料来源及许可说明
 ├── LICENSE-model2vec.txt   # 上游 Model2Vec MIT 声明
 └── CHANGELOG.md            # 版本记录
@@ -265,19 +280,25 @@ fn main() -> std::io::Result<()> {
 
 ---
 
-## 模型打包与 Jotiva 集成
+## 模型发布规范与 Jotiva 集成
 
-模型权重与源码、客户端安装包解耦，按独立版本化 ZIP 资产分发：
+稳定版使用递增的 `vX.Y.Z` 标签和标题 `Jotiva Cascade vX.Y.Z`。训练代码、样例、评测、版本记录及第三方声明随 Git 提交。权重和打包产物保留在 Git 之外。
+
+以下示例假定已将训练完成的 0.1.2 权重放入 `models/0.1.2`。打包脚本独占创建文件，复核时请使用新目录。
 
 ```sh
-mkdir -p dist
-python3 tools/package_model.py --version 0.1.1 --output dist/jotiva-cascade-model-0.1.1.zip \
-  --release-metadata dist/jotiva-cascade-release.json
+out="$(mktemp -d)"
+python3 tools/package_model.py --model-dir models/0.1.2 --version 0.1.2 \
+  --output "$out/jotiva-cascade-model-0.1.2.zip" \
+  --release-metadata "$out/jotiva-cascade-release.json"
+python3 training/check_package.py "$out/jotiva-cascade-model-0.1.2.zip"
 ```
 
 - 默认仅打包通用模型（`lex.bin`、`prefix.bin`、`ids.bin`、`center.bin`、`whiten.bin`、`policy.json` 及第三方声明），输出含逐文件大小与 SHA-256 的 `manifest.json`。
 - 可选技术策略（`tech-policy.json`）需显式传入 `--include-technical`；因该策略基于 MDN 文档（CC BY-SA 2.5+）拟合，公开发行前须独立确认其分发与署名合规条件。
+- 确认 CI 通过，标签指向对应的发布提交。发布说明应列出兼容版本、主要变化、已知限制和 ZIP 的 SHA-256。
 - 将通用 ZIP 和 `jotiva-cascade-release.json` 附到同版本的稳定 GitHub Release（标签 `vX.Y.Z`）。匿名 API 触发限流时，Jotiva 读取同一 Release 的 JSON 资产。Jotiva 使用发布元数据中的 SHA-256 校验下载，并在校验包内文件和加载模型成功后切换。更新失败时仍可使用原先安装的模型。
+- 先在草稿中检查两份资产的文件名、大小和散列，再发布为最新稳定版。发布后通过 `releases/latest/download/` 重新下载两份资产，用 `training/check_package.py` 复验。
 
 ## 许可与声明
 

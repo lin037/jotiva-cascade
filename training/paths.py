@@ -9,7 +9,7 @@ STATIC = DATA_DIR / "jot-static"
 PURPOSE = DATA_DIR / "jot-purpose"
 E5_DATA = DATA_DIR / "jot-e5"
 MDN = DATA_DIR / "jot-mdn"
-PACKED = ROOT / "packed"
+PACKED = Path(os.environ.get("JOTIVA_CASCADE_PACKED_DIR", ROOT / "packed")).resolve()
 MODEL = Path(os.environ.get("JOTIVA_CASCADE_MODEL_DIR", PROJECT / "models/local")).resolve()
 BINARY = "jotiva-cascade.exe" if os.name == "nt" else "jotiva-cascade"
 TARGET = PROJECT / os.environ.get("CARGO_TARGET_DIR", "target")

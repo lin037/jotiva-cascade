@@ -1,0 +1,49 @@
+{
+  "runtime_commit": "7fddb7e6c165e1ed1e11faabe3e5e937f47106f7",
+  "binary_sha256": "e0071956c2795997cf0bf4ad29ed23bc23d19a8487a36124731908a5f680e317",
+  "environment": "macOS 26.1 arm64, rustc 1.100.0, Python 3.14.0",
+  "packages": [
+    {
+      "version": "0.1.1",
+      "zip_bytes": 26784697,
+      "sha256": "694a146ab30d5aa878219edc72e4dc6b45b8979ea7d6caa2eba9694df7fb4719",
+      "runtime_bytes": 33754821,
+      "indexed_matches": 350,
+      "binary": "jotiva-cascade 0.1.1"
+    },
+    {
+      "version": "0.1.2",
+      "zip_bytes": 21346760,
+      "sha256": "510e28501132cc04639216675dd01016ca0d5babdce4ab84509462997d88803c",
+      "runtime_bytes": 25208751,
+      "indexed_matches": 350,
+      "binary": "jotiva-cascade 0.1.1"
+    }
+  ],
+  "performance": [
+    {
+      "model": "models/local",
+      "runs": 21,
+      "repeat": 1000,
+      "first_ms": 14.898,
+      "p50_us": 47.875,
+      "p95_us": 58.523,
+      "peak_rss_mib": 34.656
+    },
+    {
+      "model": "models/0.1.2",
+      "runs": 21,
+      "repeat": 1000,
+      "first_ms": 12.718,
+      "p50_us": 47.792,
+      "p95_us": 56.833,
+      "peak_rss_mib": 26.5
+    }
+  ],
+  "duplicate_training_zip_identical": true,
+  "metrics": {
+    "sets": 115,
+    "requests_per_model": 174880,
+    "diagnostics_match": true
+  }
+}

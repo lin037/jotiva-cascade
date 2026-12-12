@@ -1,0 +1,585 @@
+﻿version,dataset,folder,shots,present,correct,wrong,abstain,missing,fp_missing,unknown,fp_unknown,top1,blocked_correct,accuracy
+0.1.1,collectors,方寸之间：邮票、首日封和邮戳,0,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.2,collectors,方寸之间：邮票、首日封和邮戳,0,4,3,0,1,4,0,0,0,3,0,0.875
+0.1.1,collectors,盆景：造型、蟠扎和修枝,0,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.2,collectors,盆景：造型、蟠扎和修枝,0,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.1,collectors,拼装模型：板件、上色和水贴,0,4,2,0,2,4,0,0,0,3,1,0.75
+0.1.2,collectors,拼装模型：板件、上色和水贴,0,4,2,0,2,4,0,0,0,4,2,0.75
+0.1.1,collectors,调香：香水试样与配方,0,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.2,collectors,调香：香水试样与配方,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,collectors,手语社：手势练习与社团活动,0,4,2,0,2,4,0,0,0,3,1,0.75
+0.1.2,collectors,手语社：手势练习与社团活动,0,4,3,0,1,4,0,0,0,3,0,0.875
+0.1.1,collectors,皮划艇：划桨、水域和装备,0,4,3,0,1,4,1,0,0,3,0,0.75
+0.1.2,collectors,皮划艇：划桨、水域和装备,0,4,1,0,3,4,1,0,0,4,3,0.5
+0.1.1,collectors,方寸之间：邮票、首日封和邮戳,3,4,2,0,2,4,0,0,0,3,1,0.75
+0.1.2,collectors,方寸之间：邮票、首日封和邮戳,3,4,3,0,1,4,0,0,0,3,0,0.875
+0.1.1,collectors,盆景：造型、蟠扎和修枝,3,4,2,0,2,4,0,0,0,4,2,0.75
+0.1.2,collectors,盆景：造型、蟠扎和修枝,3,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.1,collectors,拼装模型：板件、上色和水贴,3,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.2,collectors,拼装模型：板件、上色和水贴,3,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.1,collectors,调香：香水试样与配方,3,4,2,0,2,4,0,0,0,4,2,0.75
+0.1.2,collectors,调香：香水试样与配方,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,collectors,手语社：手势练习与社团活动,3,4,2,0,2,4,0,0,0,3,1,0.75
+0.1.2,collectors,手语社：手势练习与社团活动,3,4,2,0,2,4,0,0,0,3,1,0.75
+0.1.1,collectors,皮划艇：划桨、水域和装备,3,4,2,0,2,4,1,0,0,3,1,0.625
+0.1.2,collectors,皮划艇：划桨、水域和装备,3,4,2,0,2,4,0,0,0,4,2,0.75
+0.1.1,festival,摊主招募：申请、资质和摊位分配,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,festival,摊主招募：申请、资质和摊位分配,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,festival,场地布置：搭建、动线、照明和供电,0,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.2,festival,场地布置：搭建、动线、照明和供电,0,4,1,0,3,4,0,0,0,2,1,0.625
+0.1.1,festival,志愿服务：排班和现场协助,0,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.2,festival,志愿服务：排班和现场协助,0,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.1,festival,宣传：预热、海报与媒体联络,0,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.2,festival,宣传：预热、海报与媒体联络,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,festival,票务：门票、核销和退款,0,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.2,festival,票务：门票、核销和退款,0,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.1,festival,舞台：演出流程和音响,0,4,1,0,3,4,0,0,0,1,0,0.625
+0.1.2,festival,舞台：演出流程和音响,0,4,3,0,1,4,0,0,0,3,0,0.875
+0.1.1,festival,摊主招募：申请、资质和摊位分配,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,festival,摊主招募：申请、资质和摊位分配,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,festival,场地布置：搭建、动线、照明和供电,3,4,0,0,4,4,0,0,0,4,4,0.5
+0.1.2,festival,场地布置：搭建、动线、照明和供电,3,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.1,festival,志愿服务：排班和现场协助,3,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.2,festival,志愿服务：排班和现场协助,3,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.1,festival,宣传：预热、海报与媒体联络,3,4,0,0,4,4,0,0,0,2,2,0.5
+0.1.2,festival,宣传：预热、海报与媒体联络,3,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.1,festival,票务：门票、核销和退款,3,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.2,festival,票务：门票、核销和退款,3,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.1,festival,舞台：演出流程和音响,3,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.2,festival,舞台：演出流程和音响,3,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.1,workflow,待澄清：缺少信息或需提问,0,4,0,0,4,4,0,0,0,2,2,0.5
+0.1.2,workflow,待澄清：缺少信息或需提问,0,4,2,0,2,4,0,0,0,4,2,0.75
+0.1.1,workflow,已排期：确认开始时间还没动工,0,4,1,0,3,4,0,0,0,2,1,0.625
+0.1.2,workflow,已排期：确认开始时间还没动工,0,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.1,workflow,执行中：已经开始处理,0,4,0,0,4,4,0,0,0,0,0,0.5
+0.1.2,workflow,执行中：已经开始处理,0,4,0,0,4,4,0,0,0,1,1,0.5
+0.1.1,workflow,验收中：等待检查、核对或签字,0,4,2,0,2,4,2,0,0,2,0,0.5
+0.1.2,workflow,验收中：等待检查、核对或签字,0,4,2,1,1,4,1,0,0,3,1,0.625
+0.1.1,workflow,已关单：完成且通过验收,0,4,1,0,3,4,2,0,0,3,2,0.375
+0.1.2,workflow,已关单：完成且通过验收,0,4,1,0,3,4,0,0,0,2,1,0.625
+0.1.1,workflow,已撤销：取消或放弃的工作,0,4,1,0,3,4,0,0,0,2,1,0.625
+0.1.2,workflow,已撤销：取消或放弃的工作,0,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.1,workflow,待澄清：缺少信息或需提问,3,4,0,0,4,4,0,0,0,3,3,0.5
+0.1.2,workflow,待澄清：缺少信息或需提问,3,4,0,0,4,4,0,0,0,4,4,0.5
+0.1.1,workflow,已排期：确认开始时间还没动工,3,4,0,0,4,4,1,0,0,3,3,0.375
+0.1.2,workflow,已排期：确认开始时间还没动工,3,4,0,0,4,4,0,0,0,2,2,0.5
+0.1.1,workflow,执行中：已经开始处理,3,4,0,0,4,4,0,0,0,1,1,0.5
+0.1.2,workflow,执行中：已经开始处理,3,4,0,0,4,4,0,0,0,1,1,0.5
+0.1.1,workflow,验收中：等待检查、核对或签字,3,4,2,1,1,4,2,0,0,2,0,0.5
+0.1.2,workflow,验收中：等待检查、核对或签字,3,4,2,0,2,4,1,0,0,3,1,0.625
+0.1.1,workflow,已关单：完成且通过验收,3,4,0,0,4,4,1,0,0,3,3,0.375
+0.1.2,workflow,已关单：完成且通过验收,3,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.1,workflow,已撤销：取消或放弃的工作,3,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.2,workflow,已撤销：取消或放弃的工作,3,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.1,bilingual,UX：usability research and interaction design,0,4,0,0,4,4,1,0,0,2,2,0.375
+0.1.2,bilingual,UX：usability research and interaction design,0,4,0,0,4,4,0,0,0,2,2,0.5
+0.1.1,bilingual,Billing：subscription charges and invoices,0,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.2,bilingual,Billing：subscription charges and invoices,0,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.1,bilingual,Localization：translations and language support,0,4,1,0,3,4,0,0,0,3,2,0.625
+0.1.2,bilingual,Localization：translations and language support,0,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.1,bilingual,"Analytics：usage data, retention and conversion",0,4,0,0,4,4,0,0,0,3,3,0.5
+0.1.2,bilingual,"Analytics：usage data, retention and conversion",0,4,0,0,4,4,0,0,0,4,4,0.5
+0.1.1,bilingual,"Delivery：builds, releases and distribution",0,4,0,0,4,4,0,0,0,0,0,0.5
+0.1.2,bilingual,"Delivery：builds, releases and distribution",0,4,0,0,4,4,0,0,0,1,1,0.5
+0.1.1,bilingual,Accessibility：screen readers and keyboard navigation,0,4,2,0,2,4,0,0,0,2,0,0.75
+0.1.2,bilingual,Accessibility：screen readers and keyboard navigation,0,4,2,0,2,4,0,0,0,3,1,0.75
+0.1.1,bilingual,UX：usability research and interaction design,3,4,0,0,4,4,0,0,0,1,1,0.5
+0.1.2,bilingual,UX：usability research and interaction design,3,4,0,0,4,4,0,0,0,3,3,0.5
+0.1.1,bilingual,Billing：subscription charges and invoices,3,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.2,bilingual,Billing：subscription charges and invoices,3,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.1,bilingual,Localization：translations and language support,3,4,1,0,3,4,0,0,0,4,3,0.625
+0.1.2,bilingual,Localization：translations and language support,3,4,2,0,2,4,0,0,0,4,2,0.75
+0.1.1,bilingual,"Analytics：usage data, retention and conversion",3,4,0,0,4,4,0,0,0,2,2,0.5
+0.1.2,bilingual,"Analytics：usage data, retention and conversion",3,4,0,0,4,4,1,0,0,2,2,0.375
+0.1.1,bilingual,"Delivery：builds, releases and distribution",3,4,0,0,4,4,0,0,0,2,2,0.5
+0.1.2,bilingual,"Delivery：builds, releases and distribution",3,4,0,0,4,4,0,0,0,4,4,0.5
+0.1.1,bilingual,Accessibility：screen readers and keyboard navigation,3,4,1,0,3,4,0,0,0,2,1,0.625
+0.1.2,bilingual,Accessibility：screen readers and keyboard navigation,3,4,1,0,3,4,0,0,0,2,1,0.625
+0.1.1,places,南塘店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,南塘店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,places,竹园店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,竹园店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,places,桂桥店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,桂桥店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,places,松洲店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,松洲店：门店报修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,places,南塘店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,南塘店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,places,竹园店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,竹园店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,places,桂桥店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,桂桥店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,places,松洲店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,places,松洲店：门店报修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,issues,冷藏设备：冰柜和冰箱故障,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,issues,冷藏设备：冰柜和冰箱故障,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,issues,房屋修缮：漏水和墙顶维修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,issues,房屋修缮：漏水和墙顶维修,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,issues,收银系统：收银机和支付终端异常,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,issues,收银系统：收银机和支付终端异常,0,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,issues,广告灯箱：招牌、门头和发光字,0,4,2,0,2,4,0,0,0,4,2,0.75
+0.1.2,issues,广告灯箱：招牌、门头和发光字,0,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.1,issues,冷藏设备：冰柜和冰箱故障,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,issues,冷藏设备：冰柜和冰箱故障,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,issues,房屋修缮：漏水和墙顶维修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,issues,房屋修缮：漏水和墙顶维修,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,issues,收银系统：收银机和支付终端异常,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.2,issues,收银系统：收银机和支付终端异常,3,4,4,0,0,4,0,0,0,4,0,1.0
+0.1.1,issues,广告灯箱：招牌、门头和发光字,3,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.2,issues,广告灯箱：招牌、门头和发光字,3,4,3,0,1,4,0,0,0,4,1,0.875
+0.1.1,dated,会议纪要：团队周会、评审结论、参会人及行动项,0,5,0,0,5,5,0,0,0,5,5,0.5
+0.1.2,dated,会议纪要：团队周会、评审结论、参会人及行动项,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,dated,故障排查：服务报错、接口超时、崩溃日志与修复方案,0,5,1,0,4,5,0,0,0,3,2,0.6
+0.1.2,dated,故障排查：服务报错、接口超时、崩溃日志与修复方案,0,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.1,dated,健身训练：健身房力量练习、跑步与运动计划,0,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.2,dated,健身训练：健身房力量练习、跑步与运动计划,0,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.1,dated,食谱：家常菜的做法、配料和烘焙步骤,0,5,0,0,5,5,0,0,0,5,5,0.5
+0.1.2,dated,食谱：家常菜的做法、配料和烘焙步骤,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,dated,购物清单：超市采购、日用品补货和待买的东西,0,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.2,dated,购物清单：超市采购、日用品补货和待买的东西,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,dated,旅行计划：出游攻略、景点路线、机票和酒店预订,0,5,0,0,5,5,0,0,0,4,4,0.5
+0.1.2,dated,旅行计划：出游攻略、景点路线、机票和酒店预订,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,dated,读书笔记：书籍摘抄、读后感与阅读心得,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.2,dated,读书笔记：书籍摘抄、读后感与阅读心得,0,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,dated,财务报销：出差费用、票据、开票及报销流程,0,5,0,0,5,5,0,0,0,4,4,0.5
+0.1.2,dated,财务报销：出差费用、票据、开票及报销流程,0,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.1,dated,Rust：所有权、借用检查、Cargo 及 Rust 编程,0,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.2,dated,Rust：所有权、借用检查、Cargo 及 Rust 编程,0,5,2,0,3,5,1,0,0,4,2,0.6
+0.1.1,dated,Python：Python 语法、pip 包管理和数据处理,0,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.2,dated,Python：Python 语法、pip 包管理和数据处理,0,5,3,0,2,5,0,0,0,4,1,0.8
+0.1.1,dated,会议纪要：团队周会、评审结论、参会人及行动项,3,5,0,0,5,5,0,0,0,5,5,0.5
+0.1.2,dated,会议纪要：团队周会、评审结论、参会人及行动项,3,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,dated,故障排查：服务报错、接口超时、崩溃日志与修复方案,3,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.2,dated,故障排查：服务报错、接口超时、崩溃日志与修复方案,3,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.1,dated,健身训练：健身房力量练习、跑步与运动计划,3,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.2,dated,健身训练：健身房力量练习、跑步与运动计划,3,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.1,dated,食谱：家常菜的做法、配料和烘焙步骤,3,5,0,0,5,5,0,0,0,4,4,0.5
+0.1.2,dated,食谱：家常菜的做法、配料和烘焙步骤,3,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,dated,购物清单：超市采购、日用品补货和待买的东西,3,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.2,dated,购物清单：超市采购、日用品补货和待买的东西,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,dated,旅行计划：出游攻略、景点路线、机票和酒店预订,3,5,0,0,5,5,0,0,0,4,4,0.5
+0.1.2,dated,旅行计划：出游攻略、景点路线、机票和酒店预订,3,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.1,dated,读书笔记：书籍摘抄、读后感与阅读心得,3,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.2,dated,读书笔记：书籍摘抄、读后感与阅读心得,3,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,dated,财务报销：出差费用、票据、开票及报销流程,3,5,0,0,5,5,0,0,0,5,5,0.5
+0.1.2,dated,财务报销：出差费用、票据、开票及报销流程,3,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.1,dated,Rust：所有权、借用检查、Cargo 及 Rust 编程,3,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.2,dated,Rust：所有权、借用检查、Cargo 及 Rust 编程,3,5,2,0,3,5,0,0,0,3,1,0.7
+0.1.1,dated,Python：Python 语法、pip 包管理和数据处理,3,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.2,dated,Python：Python 语法、pip 包管理和数据处理,3,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,names,会议纪要：,0,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.2,names,会议纪要：,0,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,names,故障排查：,0,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.2,names,故障排查：,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,names,健身训练：,0,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.2,names,健身训练：,0,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.1,names,食谱：,0,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.2,names,食谱：,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,names,购物清单：,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.2,names,购物清单：,0,5,4,0,1,5,1,0,0,5,1,0.8
+0.1.1,names,旅行计划：,0,5,1,0,4,5,0,0,0,2,1,0.6
+0.1.2,names,旅行计划：,0,5,2,0,3,5,0,0,0,3,1,0.7
+0.1.1,names,读书笔记：,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,names,读书笔记：,0,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,names,财务报销：,0,5,0,1,4,5,1,0,0,3,3,0.4
+0.1.2,names,财务报销：,0,5,5,0,0,5,1,0,0,5,0,0.9
+0.1.1,names,Rust：,0,5,2,0,3,5,0,0,0,3,1,0.7
+0.1.2,names,Rust：,0,5,2,0,3,5,0,0,0,3,1,0.7
+0.1.1,names,Python：,0,5,4,0,1,5,0,0,0,4,0,0.9
+0.1.2,names,Python：,0,5,4,0,1,5,0,0,0,4,0,0.9
+0.1.1,names,会议纪要：,3,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.2,names,会议纪要：,3,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,names,故障排查：,3,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.2,names,故障排查：,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,names,健身训练：,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,names,健身训练：,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,names,食谱：,3,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.2,names,食谱：,3,5,5,0,0,5,1,0,0,5,0,0.9
+0.1.1,names,购物清单：,3,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.2,names,购物清单：,3,5,4,0,1,5,1,0,0,5,1,0.8
+0.1.1,names,旅行计划：,3,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.2,names,旅行计划：,3,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,names,读书笔记：,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,names,读书笔记：,3,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,names,财务报销：,3,5,1,0,4,5,1,0,0,5,4,0.5
+0.1.2,names,财务报销：,3,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,names,Rust：,3,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.2,names,Rust：,3,5,2,0,3,5,0,0,0,3,1,0.7
+0.1.1,names,Python：,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,names,Python：,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,described,会议纪要：团队周会、评审结论、参会人及行动项,0,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.2,described,会议纪要：团队周会、评审结论、参会人及行动项,0,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,described,故障排查：服务报错、接口超时、崩溃日志与修复方案,0,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.2,described,故障排查：服务报错、接口超时、崩溃日志与修复方案,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,described,健身训练：健身房力量练习、跑步与运动计划,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.2,described,健身训练：健身房力量练习、跑步与运动计划,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.1,described,食谱：家常菜的做法、配料和烘焙步骤,0,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.2,described,食谱：家常菜的做法、配料和烘焙步骤,0,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,described,购物清单：超市采购、日用品补货和待买的东西,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,described,购物清单：超市采购、日用品补货和待买的东西,0,5,5,0,0,5,1,0,0,5,0,0.9
+0.1.1,described,旅行计划：出游攻略、景点路线、机票和酒店预订,0,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.2,described,旅行计划：出游攻略、景点路线、机票和酒店预订,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,described,读书笔记：书籍摘抄、读后感与阅读心得,0,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.2,described,读书笔记：书籍摘抄、读后感与阅读心得,0,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,described,财务报销：出差费用、票据、开票及报销流程,0,5,2,0,3,5,1,0,0,5,3,0.6
+0.1.2,described,财务报销：出差费用、票据、开票及报销流程,0,5,4,0,1,5,1,0,0,5,1,0.8
+0.1.1,described,Rust：所有权、借用检查、Cargo 及 Rust 编程,0,5,3,0,2,5,0,0,0,5,2,0.8
+0.1.2,described,Rust：所有权、借用检查、Cargo 及 Rust 编程,0,5,3,0,2,5,1,0,0,5,2,0.7
+0.1.1,described,Python：Python 语法、pip 包管理和数据处理,0,5,4,0,1,5,0,0,0,4,0,0.9
+0.1.2,described,Python：Python 语法、pip 包管理和数据处理,0,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,described,会议纪要：团队周会、评审结论、参会人及行动项,3,5,1,0,4,5,0,0,0,4,3,0.6
+0.1.2,described,会议纪要：团队周会、评审结论、参会人及行动项,3,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,described,故障排查：服务报错、接口超时、崩溃日志与修复方案,3,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.2,described,故障排查：服务报错、接口超时、崩溃日志与修复方案,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,described,健身训练：健身房力量练习、跑步与运动计划,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,described,健身训练：健身房力量练习、跑步与运动计划,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,described,食谱：家常菜的做法、配料和烘焙步骤,3,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.2,described,食谱：家常菜的做法、配料和烘焙步骤,3,5,5,0,0,5,1,0,0,5,0,0.9
+0.1.1,described,购物清单：超市采购、日用品补货和待买的东西,3,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.2,described,购物清单：超市采购、日用品补货和待买的东西,3,5,5,0,0,5,1,0,0,5,0,0.9
+0.1.1,described,旅行计划：出游攻略、景点路线、机票和酒店预订,3,5,1,0,4,5,0,0,0,5,4,0.6
+0.1.2,described,旅行计划：出游攻略、景点路线、机票和酒店预订,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,described,读书笔记：书籍摘抄、读后感与阅读心得,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,described,读书笔记：书籍摘抄、读后感与阅读心得,3,5,5,0,0,5,0,0,0,5,0,1.0
+0.1.1,described,财务报销：出差费用、票据、开票及报销流程,3,5,2,0,3,5,1,0,0,5,3,0.6
+0.1.2,described,财务报销：出差费用、票据、开票及报销流程,3,5,4,0,1,5,1,0,0,5,1,0.8
+0.1.1,described,Rust：所有权、借用检查、Cargo 及 Rust 编程,3,5,2,0,3,5,0,0,0,4,2,0.7
+0.1.2,described,Rust：所有权、借用检查、Cargo 及 Rust 编程,3,5,2,0,3,5,0,0,0,5,3,0.7
+0.1.1,described,Python：Python 语法、pip 包管理和数据处理,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.2,described,Python：Python 语法、pip 包管理和数据处理,3,5,4,0,1,5,0,0,0,5,1,0.9
+0.1.1,zh-short,境外用卡：旅行时能否在海外消费和取款,0,19,8,1,10,19,4,0,0,14,6,0.60526
+0.1.2,zh-short,境外用卡：旅行时能否在海外消费和取款,0,19,14,1,4,19,2,0,0,16,2,0.81579
+0.1.1,zh-short,联系资料：搬家后更改通讯地址,0,24,12,1,11,24,1,0,0,22,10,0.72917
+0.1.2,zh-short,联系资料：搬家后更改通讯地址,0,24,16,1,7,24,1,0,0,22,6,0.8125
+0.1.1,zh-short,手机银行故障：应用闪退或无法登录,0,9,3,1,5,9,1,0,0,6,3,0.61111
+0.1.2,zh-short,手机银行故障：应用闪退或无法登录,0,9,4,2,3,9,6,0,0,6,2,0.38889
+0.1.1,zh-short,取现额度：自动柜员机每日最多可取金额,0,15,9,0,6,15,1,0,0,14,5,0.76667
+0.1.2,zh-short,取现额度：自动柜员机每日最多可取金额,0,15,11,0,4,15,1,0,0,13,2,0.83333
+0.1.1,zh-short,账户余额：查询账户里还剩多少钱,0,21,19,0,2,21,1,0,0,21,2,0.92857
+0.1.2,zh-short,账户余额：查询账户里还剩多少钱,0,21,18,0,3,21,0,0,0,21,3,0.92857
+0.1.1,zh-short,企业融资：申请经营贷款,0,21,19,0,2,21,0,0,0,21,2,0.95238
+0.1.2,zh-short,企业融资：申请经营贷款,0,21,13,0,8,21,1,0,0,19,6,0.78571
+0.1.1,zh-short,银行卡异常：刷卡支付无法使用,0,18,6,0,12,18,0,0,0,14,8,0.66667
+0.1.2,zh-short,银行卡异常：刷卡支付无法使用,0,18,12,0,6,18,2,0,0,17,5,0.77778
+0.1.1,zh-short,现金存入：把纸币存入银行账户,0,21,13,3,5,21,9,0,0,16,3,0.59524
+0.1.2,zh-short,现金存入：把纸币存入银行账户,0,21,14,0,7,21,5,0,0,17,3,0.71429
+0.1.1,zh-short,自动扣款：管理周期性代扣授权,0,17,0,2,15,17,2,0,0,0,0,0.44118
+0.1.2,zh-short,自动扣款：管理周期性代扣授权,0,17,0,0,17,17,0,0,0,0,0,0.5
+0.1.1,zh-short,挂失冻结：临时停用银行卡,0,18,10,1,7,18,2,0,0,11,1,0.72222
+0.1.2,zh-short,挂失冻结：临时停用银行卡,0,18,10,0,8,18,2,0,0,14,4,0.72222
+0.1.1,zh-short,大额付款：批准高金额交易,0,6,0,0,6,6,0,0,0,2,2,0.5
+0.1.2,zh-short,大额付款：批准高金额交易,0,6,0,0,6,6,0,0,0,0,0,0.5
+0.1.1,zh-short,联名账户：两人共同开户,0,19,15,0,4,19,8,0,0,19,4,0.68421
+0.1.2,zh-short,联名账户：两人共同开户,0,19,17,0,2,19,0,0,0,19,2,0.94737
+0.1.1,zh-short,近期账单：查看最近的交易明细,0,20,6,0,14,20,0,0,0,12,6,0.65
+0.1.2,zh-short,近期账单：查看最近的交易明细,0,20,7,2,11,20,3,0,0,13,6,0.6
+0.1.1,zh-short,缴费：支付账单和发票,0,24,16,1,7,24,9,0,0,19,3,0.64583
+0.1.2,zh-short,缴费：支付账单和发票,0,24,13,0,11,24,1,0,0,21,8,0.75
+0.1.1,zh-short,境外用卡：旅行时能否在海外消费和取款,3,19,15,0,4,19,0,0,0,17,2,0.89474
+0.1.2,zh-short,境外用卡：旅行时能否在海外消费和取款,3,19,16,0,3,19,0,0,0,17,1,0.92105
+0.1.1,zh-short,联系资料：搬家后更改通讯地址,3,24,16,0,8,24,0,0,0,22,6,0.83333
+0.1.2,zh-short,联系资料：搬家后更改通讯地址,3,24,17,0,7,24,0,0,0,22,5,0.85417
+0.1.1,zh-short,手机银行故障：应用闪退或无法登录,3,9,2,1,6,9,2,0,0,6,4,0.5
+0.1.2,zh-short,手机银行故障：应用闪退或无法登录,3,9,3,2,4,9,3,0,0,6,3,0.5
+0.1.1,zh-short,取现额度：自动柜员机每日最多可取金额,3,15,9,0,6,15,0,0,0,15,6,0.8
+0.1.2,zh-short,取现额度：自动柜员机每日最多可取金额,3,15,11,0,4,15,0,0,0,14,3,0.86667
+0.1.1,zh-short,账户余额：查询账户里还剩多少钱,3,21,20,0,1,21,3,0,0,21,1,0.90476
+0.1.2,zh-short,账户余额：查询账户里还剩多少钱,3,21,17,0,4,21,1,0,0,21,4,0.88095
+0.1.1,zh-short,企业融资：申请经营贷款,3,21,21,0,0,21,0,0,0,21,0,1.0
+0.1.2,zh-short,企业融资：申请经营贷款,3,21,16,0,5,21,0,0,0,20,4,0.88095
+0.1.1,zh-short,银行卡异常：刷卡支付无法使用,3,18,5,0,13,18,0,0,0,17,12,0.63889
+0.1.2,zh-short,银行卡异常：刷卡支付无法使用,3,18,14,0,4,18,1,0,0,17,3,0.86111
+0.1.1,zh-short,现金存入：把纸币存入银行账户,3,21,15,2,4,21,9,0,0,19,4,0.64286
+0.1.2,zh-short,现金存入：把纸币存入银行账户,3,21,14,0,7,21,1,0,0,20,6,0.80952
+0.1.1,zh-short,自动扣款：管理周期性代扣授权,3,17,6,1,10,17,1,0,0,14,8,0.64706
+0.1.2,zh-short,自动扣款：管理周期性代扣授权,3,17,1,1,15,17,2,0,0,11,10,0.47059
+0.1.1,zh-short,挂失冻结：临时停用银行卡,3,18,13,1,4,18,1,0,0,16,3,0.83333
+0.1.2,zh-short,挂失冻结：临时停用银行卡,3,18,11,0,7,18,0,0,0,18,7,0.80556
+0.1.1,zh-short,大额付款：批准高金额交易,3,6,0,0,6,6,0,0,0,3,3,0.5
+0.1.2,zh-short,大额付款：批准高金额交易,3,6,0,0,6,6,0,0,0,1,1,0.5
+0.1.1,zh-short,联名账户：两人共同开户,3,19,9,0,10,19,9,0,0,18,9,0.5
+0.1.2,zh-short,联名账户：两人共同开户,3,19,16,0,3,19,0,0,0,18,2,0.92105
+0.1.1,zh-short,近期账单：查看最近的交易明细,3,20,12,0,8,20,0,0,0,18,6,0.8
+0.1.2,zh-short,近期账单：查看最近的交易明细,3,20,12,1,7,20,1,0,0,19,7,0.775
+0.1.1,zh-short,缴费：支付账单和发票,3,24,20,0,4,24,1,0,0,23,3,0.89583
+0.1.2,zh-short,缴费：支付账单和发票,3,24,18,0,6,24,0,0,0,24,6,0.875
+0.1.1,zh-en,Using cards overseas：access to money while travelling,0,16,0,0,16,16,0,0,0,7,7,0.5
+0.1.2,zh-en,Using cards overseas：access to money while travelling,0,16,1,0,15,16,0,0,0,13,12,0.53125
+0.1.1,zh-en,Contact details：updating the mailing address,0,6,1,0,5,6,0,0,0,5,4,0.58333
+0.1.2,zh-en,Contact details：updating the mailing address,0,6,2,0,4,6,0,0,0,6,4,0.66667
+0.1.1,zh-en,Mobile banking incident：application crashes or login errors,0,16,0,0,16,16,0,0,0,11,11,0.5
+0.1.2,zh-en,Mobile banking incident：application crashes or login errors,0,16,1,0,15,16,0,0,0,10,9,0.53125
+0.1.1,zh-en,Cash withdrawal ceiling：daily limits at cash machines,0,18,0,0,18,18,0,0,0,15,15,0.5
+0.1.2,zh-en,Cash withdrawal ceiling：daily limits at cash machines,0,18,0,0,18,18,0,0,0,15,15,0.5
+0.1.1,zh-en,Account funds：checking available balance,0,11,0,0,11,11,0,0,0,7,7,0.5
+0.1.2,zh-en,Account funds：checking available balance,0,11,1,0,10,11,0,0,0,8,7,0.54545
+0.1.1,zh-en,Business financing：borrowing money for a company,0,12,0,0,12,12,0,0,0,12,12,0.5
+0.1.2,zh-en,Business financing：borrowing money for a company,0,12,1,0,11,12,0,0,0,12,11,0.54167
+0.1.1,zh-en,Card malfunction：payment card no longer works,0,19,0,0,19,19,0,0,0,9,9,0.5
+0.1.2,zh-en,Card malfunction：payment card no longer works,0,19,0,0,19,19,0,0,0,13,13,0.5
+0.1.1,zh-en,Cash deposits：paying banknotes into an account,0,10,1,0,9,10,0,0,0,7,6,0.55
+0.1.2,zh-en,Cash deposits：paying banknotes into an account,0,10,0,0,10,10,0,0,0,4,4,0.5
+0.1.1,zh-en,Debit mandates：automatic recurring withdrawals,0,14,0,0,14,14,0,0,0,0,0,0.5
+0.1.2,zh-en,Debit mandates：automatic recurring withdrawals,0,14,0,0,14,14,0,0,0,0,0,0.5
+0.1.1,zh-en,Block a card：temporarily stop card use,0,8,0,0,8,8,0,0,0,0,0,0.5
+0.1.2,zh-en,Block a card：temporarily stop card use,0,8,0,0,8,8,0,0,0,3,3,0.5
+0.1.1,zh-en,Large payments：authorizing an unusually large transaction,0,24,0,0,24,24,0,0,0,4,4,0.5
+0.1.2,zh-en,Large payments：authorizing an unusually large transaction,0,24,0,0,24,24,0,0,0,4,4,0.5
+0.1.1,zh-en,Shared finances：opening an account with another person,0,12,0,0,12,12,0,0,0,11,11,0.5
+0.1.2,zh-en,Shared finances：opening an account with another person,0,12,0,0,12,12,0,0,0,8,8,0.5
+0.1.1,zh-en,Account activity：reviewing recent transactions,0,14,0,0,14,14,0,0,0,6,6,0.5
+0.1.2,zh-en,Account activity：reviewing recent transactions,0,14,0,0,14,14,0,0,0,9,9,0.5
+0.1.1,zh-en,Bill payments：settling bills and invoices,0,6,0,0,6,6,0,0,0,0,0,0.5
+0.1.2,zh-en,Bill payments：settling bills and invoices,0,6,0,0,6,6,0,0,0,4,4,0.5
+0.1.1,zh-en,Using cards overseas：access to money while travelling,3,16,9,0,7,16,0,0,0,16,7,0.78125
+0.1.2,zh-en,Using cards overseas：access to money while travelling,3,16,10,0,6,16,0,0,0,15,5,0.8125
+0.1.1,zh-en,Contact details：updating the mailing address,3,6,4,0,2,6,0,0,0,6,2,0.83333
+0.1.2,zh-en,Contact details：updating the mailing address,3,6,4,0,2,6,0,0,0,6,2,0.83333
+0.1.1,zh-en,Mobile banking incident：application crashes or login errors,3,16,7,1,8,16,1,0,0,14,7,0.6875
+0.1.2,zh-en,Mobile banking incident：application crashes or login errors,3,16,7,0,9,16,1,0,0,12,5,0.6875
+0.1.1,zh-en,Cash withdrawal ceiling：daily limits at cash machines,3,18,14,0,4,18,0,0,0,18,4,0.88889
+0.1.2,zh-en,Cash withdrawal ceiling：daily limits at cash machines,3,18,13,0,5,18,0,0,0,18,5,0.86111
+0.1.1,zh-en,Account funds：checking available balance,3,11,10,0,1,11,2,0,0,10,0,0.86364
+0.1.2,zh-en,Account funds：checking available balance,3,11,8,0,3,11,0,0,0,11,3,0.86364
+0.1.1,zh-en,Business financing：borrowing money for a company,3,12,11,0,1,12,0,0,0,12,1,0.95833
+0.1.2,zh-en,Business financing：borrowing money for a company,3,12,10,0,2,12,0,0,0,12,2,0.91667
+0.1.1,zh-en,Card malfunction：payment card no longer works,3,19,8,0,11,19,0,0,0,17,9,0.71053
+0.1.2,zh-en,Card malfunction：payment card no longer works,3,19,8,0,11,19,0,0,0,17,9,0.71053
+0.1.1,zh-en,Cash deposits：paying banknotes into an account,3,10,7,0,3,10,4,0,0,9,2,0.65
+0.1.2,zh-en,Cash deposits：paying banknotes into an account,3,10,5,0,5,10,0,0,0,8,3,0.75
+0.1.1,zh-en,Debit mandates：automatic recurring withdrawals,3,14,1,0,13,14,0,0,0,8,7,0.53571
+0.1.2,zh-en,Debit mandates：automatic recurring withdrawals,3,14,1,1,12,14,1,0,0,6,5,0.5
+0.1.1,zh-en,Block a card：temporarily stop card use,3,8,4,0,4,8,1,0,0,8,4,0.6875
+0.1.2,zh-en,Block a card：temporarily stop card use,3,8,4,0,4,8,0,0,0,7,3,0.75
+0.1.1,zh-en,Large payments：authorizing an unusually large transaction,3,24,2,0,22,24,0,0,0,18,16,0.54167
+0.1.2,zh-en,Large payments：authorizing an unusually large transaction,3,24,3,0,21,24,0,0,0,13,10,0.5625
+0.1.1,zh-en,Shared finances：opening an account with another person,3,12,3,0,9,12,1,0,0,9,6,0.58333
+0.1.2,zh-en,Shared finances：opening an account with another person,3,12,5,0,7,12,0,0,0,9,4,0.70833
+0.1.1,zh-en,Account activity：reviewing recent transactions,3,14,5,0,9,14,0,0,0,12,7,0.67857
+0.1.2,zh-en,Account activity：reviewing recent transactions,3,14,4,0,10,14,0,0,0,14,10,0.64286
+0.1.1,zh-en,Bill payments：settling bills and invoices,3,6,6,0,0,6,0,0,0,6,0,1.0
+0.1.2,zh-en,Bill payments：settling bills and invoices,3,6,5,0,1,6,0,0,0,6,1,0.91667
+0.1.1,en-US,Using cards overseas：access to money while travelling,0,30,16,0,14,30,0,0,0,26,10,0.76667
+0.1.2,en-US,Using cards overseas：access to money while travelling,0,30,16,0,14,30,0,0,0,27,11,0.76667
+0.1.1,en-US,Contact details：updating the mailing address,0,23,11,1,11,23,1,0,0,21,10,0.71739
+0.1.2,en-US,Contact details：updating the mailing address,0,23,18,0,5,23,0,0,0,21,3,0.8913
+0.1.1,en-US,Mobile banking incident：application crashes or login errors,0,37,5,1,31,37,1,0,0,20,15,0.55405
+0.1.2,en-US,Mobile banking incident：application crashes or login errors,0,37,10,1,26,37,2,0,0,29,19,0.60811
+0.1.1,en-US,Cash withdrawal ceiling：daily limits at cash machines,0,38,15,0,23,38,0,0,0,37,22,0.69737
+0.1.2,en-US,Cash withdrawal ceiling：daily limits at cash machines,0,38,30,0,8,38,0,0,0,36,6,0.89474
+0.1.1,en-US,Account funds：checking available balance,0,31,24,1,6,31,2,0,0,27,3,0.85484
+0.1.2,en-US,Account funds：checking available balance,0,31,23,0,8,31,1,0,0,28,5,0.85484
+0.1.1,en-US,Business financing：borrowing money for a company,0,33,25,0,8,33,0,0,0,32,7,0.87879
+0.1.2,en-US,Business financing：borrowing money for a company,0,33,27,0,6,33,0,0,0,32,5,0.90909
+0.1.1,en-US,Card malfunction：payment card no longer works,0,41,4,0,37,41,1,0,0,27,23,0.53659
+0.1.2,en-US,Card malfunction：payment card no longer works,0,41,8,1,32,41,1,0,0,30,22,0.58537
+0.1.1,en-US,Cash deposits：paying banknotes into an account,0,37,31,0,6,37,1,0,0,36,5,0.90541
+0.1.2,en-US,Cash deposits：paying banknotes into an account,0,37,28,0,9,37,2,0,0,34,6,0.85135
+0.1.1,en-US,Debit mandates：automatic recurring withdrawals,0,30,0,3,27,30,3,0,0,17,17,0.45
+0.1.2,en-US,Debit mandates：automatic recurring withdrawals,0,30,2,3,25,30,3,0,0,26,24,0.48333
+0.1.1,en-US,Block a card：temporarily stop card use,0,34,1,0,33,34,0,0,0,13,12,0.51471
+0.1.2,en-US,Block a card：temporarily stop card use,0,34,6,1,27,34,1,0,0,24,18,0.57353
+0.1.1,en-US,Large payments：authorizing an unusually large transaction,0,37,0,3,34,37,3,0,0,21,21,0.45946
+0.1.2,en-US,Large payments：authorizing an unusually large transaction,0,37,0,2,35,37,2,0,0,11,11,0.47297
+0.1.1,en-US,Shared finances：opening an account with another person,0,36,0,0,36,36,0,0,0,24,24,0.5
+0.1.2,en-US,Shared finances：opening an account with another person,0,36,1,0,35,36,0,0,0,22,21,0.51389
+0.1.1,en-US,Account activity：reviewing recent transactions,0,31,11,1,19,31,18,0,0,24,13,0.3871
+0.1.2,en-US,Account activity：reviewing recent transactions,0,31,17,1,13,31,9,0,0,20,3,0.62903
+0.1.1,en-US,Bill payments：settling bills and invoices,0,26,16,1,9,26,4,0,0,20,4,0.73077
+0.1.2,en-US,Bill payments：settling bills and invoices,0,26,14,0,12,26,0,0,0,23,9,0.76923
+0.1.1,en-US,Using cards overseas：access to money while travelling,3,30,19,0,11,30,0,0,0,27,8,0.81667
+0.1.2,en-US,Using cards overseas：access to money while travelling,3,30,20,0,10,30,0,0,0,30,10,0.83333
+0.1.1,en-US,Contact details：updating the mailing address,3,23,21,1,1,23,1,0,0,22,1,0.93478
+0.1.2,en-US,Contact details：updating the mailing address,3,23,21,0,2,23,0,0,0,23,2,0.95652
+0.1.1,en-US,Mobile banking incident：application crashes or login errors,3,37,12,0,25,37,1,0,0,27,15,0.64865
+0.1.2,en-US,Mobile banking incident：application crashes or login errors,3,37,17,0,20,37,3,0,0,32,15,0.68919
+0.1.1,en-US,Cash withdrawal ceiling：daily limits at cash machines,3,38,32,0,6,38,0,0,0,35,3,0.92105
+0.1.2,en-US,Cash withdrawal ceiling：daily limits at cash machines,3,38,33,0,5,38,0,0,0,37,4,0.93421
+0.1.1,en-US,Account funds：checking available balance,3,31,25,2,4,31,5,0,0,27,2,0.82258
+0.1.2,en-US,Account funds：checking available balance,3,31,25,1,5,31,1,0,0,29,4,0.8871
+0.1.1,en-US,Business financing：borrowing money for a company,3,33,28,0,5,33,0,0,0,32,4,0.92424
+0.1.2,en-US,Business financing：borrowing money for a company,3,33,28,0,5,33,0,0,0,32,4,0.92424
+0.1.1,en-US,Card malfunction：payment card no longer works,3,41,17,1,23,41,3,0,0,33,16,0.67073
+0.1.2,en-US,Card malfunction：payment card no longer works,3,41,20,0,21,41,0,0,0,35,15,0.7439
+0.1.1,en-US,Cash deposits：paying banknotes into an account,3,37,35,0,2,37,0,0,0,37,2,0.97297
+0.1.2,en-US,Cash deposits：paying banknotes into an account,3,37,34,0,3,37,0,0,0,37,3,0.95946
+0.1.1,en-US,Debit mandates：automatic recurring withdrawals,3,30,26,3,1,30,3,0,0,27,1,0.88333
+0.1.2,en-US,Debit mandates：automatic recurring withdrawals,3,30,26,3,1,30,3,0,0,27,1,0.88333
+0.1.1,en-US,Block a card：temporarily stop card use,3,34,18,2,14,34,3,0,0,24,6,0.72059
+0.1.2,en-US,Block a card：temporarily stop card use,3,34,17,1,16,34,3,0,0,28,11,0.70588
+0.1.1,en-US,Large payments：authorizing an unusually large transaction,3,37,21,2,14,37,8,0,0,31,10,0.67568
+0.1.2,en-US,Large payments：authorizing an unusually large transaction,3,37,18,1,18,37,3,0,0,32,14,0.7027
+0.1.1,en-US,Shared finances：opening an account with another person,3,36,32,0,4,36,0,0,0,34,2,0.94444
+0.1.2,en-US,Shared finances：opening an account with another person,3,36,26,0,10,36,0,0,0,36,10,0.86111
+0.1.1,en-US,Account activity：reviewing recent transactions,3,31,25,0,6,31,2,0,0,28,3,0.87097
+0.1.2,en-US,Account activity：reviewing recent transactions,3,31,25,0,6,31,0,0,0,27,2,0.90323
+0.1.1,en-US,Bill payments：settling bills and invoices,3,26,21,0,5,26,7,0,0,23,2,0.76923
+0.1.2,en-US,Bill payments：settling bills and invoices,3,26,19,0,7,26,6,0,0,25,6,0.75
+0.1.1,zh-CN,境外用卡：旅行时能否在海外消费和取款,0,16,3,0,13,16,2,0,0,8,5,0.53125
+0.1.2,zh-CN,境外用卡：旅行时能否在海外消费和取款,0,16,7,0,9,16,0,0,0,14,7,0.71875
+0.1.1,zh-CN,联系资料：搬家后更改通讯地址,0,6,3,0,3,6,0,0,0,4,1,0.75
+0.1.2,zh-CN,联系资料：搬家后更改通讯地址,0,6,2,0,4,6,0,0,0,5,3,0.66667
+0.1.1,zh-CN,手机银行故障：应用闪退或无法登录,0,16,4,2,10,16,2,0,0,10,6,0.5625
+0.1.2,zh-CN,手机银行故障：应用闪退或无法登录,0,16,4,1,11,16,5,0,0,11,7,0.46875
+0.1.1,zh-CN,取现额度：自动柜员机每日最多可取金额,0,18,16,0,2,18,1,0,0,18,2,0.91667
+0.1.2,zh-CN,取现额度：自动柜员机每日最多可取金额,0,18,16,0,2,18,1,0,0,18,2,0.91667
+0.1.1,zh-CN,账户余额：查询账户里还剩多少钱,0,11,10,0,1,11,2,0,0,11,1,0.86364
+0.1.2,zh-CN,账户余额：查询账户里还剩多少钱,0,11,10,0,1,11,0,0,0,10,0,0.95455
+0.1.1,zh-CN,企业融资：申请经营贷款,0,12,9,0,3,12,0,0,0,12,3,0.875
+0.1.2,zh-CN,企业融资：申请经营贷款,0,12,7,0,5,12,0,0,0,12,5,0.79167
+0.1.1,zh-CN,银行卡异常：刷卡支付无法使用,0,19,4,0,15,19,0,0,0,18,14,0.60526
+0.1.2,zh-CN,银行卡异常：刷卡支付无法使用,0,19,11,0,8,19,0,0,0,18,7,0.78947
+0.1.1,zh-CN,现金存入：把纸币存入银行账户,0,10,7,0,3,10,9,0,0,8,1,0.4
+0.1.2,zh-CN,现金存入：把纸币存入银行账户,0,10,3,0,7,10,3,0,0,8,5,0.5
+0.1.1,zh-CN,自动扣款：管理周期性代扣授权,0,14,0,1,13,14,1,0,0,0,0,0.46429
+0.1.2,zh-CN,自动扣款：管理周期性代扣授权,0,14,0,0,14,14,0,0,0,0,0,0.5
+0.1.1,zh-CN,挂失冻结：临时停用银行卡,0,8,4,0,4,8,1,0,0,7,3,0.6875
+0.1.2,zh-CN,挂失冻结：临时停用银行卡,0,8,3,0,5,8,2,0,0,7,4,0.5625
+0.1.1,zh-CN,大额付款：批准高金额交易,0,24,0,0,24,24,1,0,0,11,11,0.47917
+0.1.2,zh-CN,大额付款：批准高金额交易,0,24,0,1,23,24,1,0,0,7,7,0.47917
+0.1.1,zh-CN,联名账户：两人共同开户,0,12,4,0,8,12,3,0,0,9,5,0.54167
+0.1.2,zh-CN,联名账户：两人共同开户,0,12,7,0,5,12,0,0,0,10,3,0.79167
+0.1.1,zh-CN,近期账单：查看最近的交易明细,0,14,2,0,12,14,0,0,0,6,4,0.57143
+0.1.2,zh-CN,近期账单：查看最近的交易明细,0,14,3,0,11,14,0,0,0,12,9,0.60714
+0.1.1,zh-CN,缴费：支付账单和发票,0,6,3,0,3,6,1,0,0,6,3,0.66667
+0.1.2,zh-CN,缴费：支付账单和发票,0,6,3,0,3,6,0,0,0,5,2,0.75
+0.1.1,zh-CN,境外用卡：旅行时能否在海外消费和取款,3,16,11,0,5,16,0,0,0,15,4,0.84375
+0.1.2,zh-CN,境外用卡：旅行时能否在海外消费和取款,3,16,12,0,4,16,0,0,0,16,4,0.875
+0.1.1,zh-CN,联系资料：搬家后更改通讯地址,3,6,3,0,3,6,1,0,0,6,3,0.66667
+0.1.2,zh-CN,联系资料：搬家后更改通讯地址,3,6,3,0,3,6,0,0,0,6,3,0.75
+0.1.1,zh-CN,手机银行故障：应用闪退或无法登录,3,16,8,1,7,16,6,0,0,14,6,0.5625
+0.1.2,zh-CN,手机银行故障：应用闪退或无法登录,3,16,8,1,7,16,7,0,0,12,4,0.53125
+0.1.1,zh-CN,取现额度：自动柜员机每日最多可取金额,3,18,17,0,1,18,1,0,0,18,1,0.94444
+0.1.2,zh-CN,取现额度：自动柜员机每日最多可取金额,3,18,17,0,1,18,0,0,0,18,1,0.97222
+0.1.1,zh-CN,账户余额：查询账户里还剩多少钱,3,11,10,0,1,11,3,0,0,10,0,0.81818
+0.1.2,zh-CN,账户余额：查询账户里还剩多少钱,3,11,10,0,1,11,1,0,0,10,0,0.90909
+0.1.1,zh-CN,企业融资：申请经营贷款,3,12,11,0,1,12,0,0,0,12,1,0.95833
+0.1.2,zh-CN,企业融资：申请经营贷款,3,12,11,0,1,12,0,0,0,12,1,0.95833
+0.1.1,zh-CN,银行卡异常：刷卡支付无法使用,3,19,14,0,5,19,0,0,0,19,5,0.86842
+0.1.2,zh-CN,银行卡异常：刷卡支付无法使用,3,19,12,0,7,19,2,0,0,17,5,0.76316
+0.1.1,zh-CN,现金存入：把纸币存入银行账户,3,10,8,0,2,10,8,0,0,9,1,0.5
+0.1.2,zh-CN,现金存入：把纸币存入银行账户,3,10,6,0,4,10,1,0,0,10,4,0.75
+0.1.1,zh-CN,自动扣款：管理周期性代扣授权,3,14,3,0,11,14,2,0,0,10,7,0.53571
+0.1.2,zh-CN,自动扣款：管理周期性代扣授权,3,14,1,0,13,14,3,0,0,7,6,0.42857
+0.1.1,zh-CN,挂失冻结：临时停用银行卡,3,8,7,0,1,8,1,0,0,8,1,0.875
+0.1.2,zh-CN,挂失冻结：临时停用银行卡,3,8,7,0,1,8,2,0,0,7,0,0.8125
+0.1.1,zh-CN,大额付款：批准高金额交易,3,24,4,0,20,24,0,0,0,16,12,0.58333
+0.1.2,zh-CN,大额付款：批准高金额交易,3,24,3,0,21,24,1,0,0,12,9,0.54167
+0.1.1,zh-CN,联名账户：两人共同开户,3,12,5,2,5,12,6,0,0,8,3,0.45833
+0.1.2,zh-CN,联名账户：两人共同开户,3,12,7,0,5,12,2,0,0,10,3,0.70833
+0.1.1,zh-CN,近期账单：查看最近的交易明细,3,14,6,0,8,14,0,0,0,11,5,0.71429
+0.1.2,zh-CN,近期账单：查看最近的交易明细,3,14,7,0,7,14,1,0,0,14,7,0.71429
+0.1.1,zh-CN,缴费：支付账单和发票,3,6,6,0,0,6,0,0,0,6,0,1.0
+0.1.2,zh-CN,缴费：支付账单和发票,3,6,6,0,0,6,0,0,0,6,0,1.0
+0.1.1,fr-FR,Carte à l'étranger：utiliser ses moyens de paiement en voyage,0,42,31,0,11,42,0,0,0,37,6,0.86905
+0.1.2,fr-FR,Carte à l'étranger：utiliser ses moyens de paiement en voyage,0,42,33,0,9,42,0,0,0,37,4,0.89286
+0.1.1,fr-FR,Coordonnées：changer son adresse postale,0,33,16,0,17,33,0,0,0,28,12,0.74242
+0.1.2,fr-FR,Coordonnées：changer son adresse postale,0,33,18,0,15,33,0,0,0,29,11,0.77273
+0.1.1,fr-FR,Incident mobile：application bancaire en panne ou connexion impossible,0,26,7,0,19,26,0,0,0,23,16,0.63462
+0.1.2,fr-FR,Incident mobile：application bancaire en panne ou connexion impossible,0,26,9,0,17,26,1,0,0,24,15,0.65385
+0.1.1,fr-FR,Plafond de retrait：limite quotidienne au distributeur,0,32,3,0,29,32,1,0,0,15,12,0.53125
+0.1.2,fr-FR,Plafond de retrait：limite quotidienne au distributeur,0,32,3,0,29,32,1,0,0,11,8,0.53125
+0.1.1,fr-FR,Solde du compte：consulter les fonds disponibles,0,34,5,0,29,34,1,0,0,30,25,0.55882
+0.1.2,fr-FR,Solde du compte：consulter les fonds disponibles,0,34,10,0,24,34,0,0,0,32,22,0.64706
+0.1.1,fr-FR,Financement professionnel：emprunter pour son entreprise,0,32,3,0,29,32,0,0,0,23,20,0.54688
+0.1.2,fr-FR,Financement professionnel：emprunter pour son entreprise,0,32,2,0,30,32,0,0,0,23,21,0.53125
+0.1.1,fr-FR,Dysfonctionnement de carte：carte de paiement inutilisable,0,37,0,1,36,37,4,0,0,21,21,0.44595
+0.1.2,fr-FR,Dysfonctionnement de carte：carte de paiement inutilisable,0,37,0,2,35,37,2,0,0,14,14,0.47297
+0.1.1,fr-FR,Dépôt d'espèces：verser du liquide sur un compte,0,33,0,0,33,33,0,0,0,5,5,0.5
+0.1.2,fr-FR,Dépôt d'espèces：verser du liquide sur un compte,0,33,1,0,32,33,0,0,0,25,24,0.51515
+0.1.1,fr-FR,Prélèvements：mandats de débit automatique,0,36,21,0,15,36,0,0,0,35,14,0.79167
+0.1.2,fr-FR,Prélèvements：mandats de débit automatique,0,36,6,0,30,36,0,0,0,34,28,0.58333
+0.1.1,fr-FR,Blocage de carte：suspendre les paiements par carte,0,25,2,0,23,25,1,0,0,23,21,0.52
+0.1.2,fr-FR,Blocage de carte：suspendre les paiements par carte,0,25,15,0,10,25,1,0,0,24,9,0.78
+0.1.1,fr-FR,Paiements importants：autoriser une transaction de montant élevé,0,36,0,0,36,36,1,0,0,3,3,0.48611
+0.1.2,fr-FR,Paiements importants：autoriser une transaction de montant élevé,0,36,2,0,34,36,1,0,0,5,3,0.51389
+0.1.1,fr-FR,Compte joint：ouvrir un compte à plusieurs,0,38,15,0,23,38,1,0,0,33,18,0.68421
+0.1.2,fr-FR,Compte joint：ouvrir un compte à plusieurs,0,38,18,0,20,38,1,0,0,35,17,0.72368
+0.1.1,fr-FR,Historique récent：consulter les dernières opérations,0,35,1,0,34,35,1,0,0,18,17,0.5
+0.1.2,fr-FR,Historique récent：consulter les dernières opérations,0,35,4,1,30,35,1,0,0,21,17,0.54286
+0.1.1,fr-FR,Règlement de facture：payer une somme facturée,0,30,28,0,2,30,0,0,0,28,0,0.96667
+0.1.2,fr-FR,Règlement de facture：payer une somme facturée,0,30,28,0,2,30,0,0,0,28,0,0.96667
+0.1.1,fr-FR,Carte à l'étranger：utiliser ses moyens de paiement en voyage,3,42,33,0,9,42,2,0,0,37,4,0.86905
+0.1.2,fr-FR,Carte à l'étranger：utiliser ses moyens de paiement en voyage,3,42,34,0,8,42,2,0,0,39,5,0.88095
+0.1.1,fr-FR,Coordonnées：changer son adresse postale,3,33,25,0,8,33,0,0,0,33,8,0.87879
+0.1.2,fr-FR,Coordonnées：changer son adresse postale,3,33,26,0,7,33,0,0,0,32,6,0.89394
+0.1.1,fr-FR,Incident mobile：application bancaire en panne ou connexion impossible,3,26,9,0,17,26,2,0,0,23,14,0.63462
+0.1.2,fr-FR,Incident mobile：application bancaire en panne ou connexion impossible,3,26,13,0,13,26,1,0,0,25,12,0.73077
+0.1.1,fr-FR,Plafond de retrait：limite quotidienne au distributeur,3,32,20,0,12,32,3,0,0,28,8,0.76562
+0.1.2,fr-FR,Plafond de retrait：limite quotidienne au distributeur,3,32,16,0,16,32,3,0,0,28,12,0.70312
+0.1.1,fr-FR,Solde du compte：consulter les fonds disponibles,3,34,22,3,9,34,5,0,0,27,5,0.75
+0.1.2,fr-FR,Solde du compte：consulter les fonds disponibles,3,34,25,1,8,34,3,0,0,29,4,0.82353
+0.1.1,fr-FR,Financement professionnel：emprunter pour son entreprise,3,32,29,0,3,32,0,0,0,31,2,0.95312
+0.1.2,fr-FR,Financement professionnel：emprunter pour son entreprise,3,32,27,0,5,32,0,0,0,31,4,0.92188
+0.1.1,fr-FR,Dysfonctionnement de carte：carte de paiement inutilisable,3,37,17,0,20,37,0,0,0,33,16,0.72973
+0.1.2,fr-FR,Dysfonctionnement de carte：carte de paiement inutilisable,3,37,7,0,30,37,1,0,0,32,25,0.58108
+0.1.1,fr-FR,Dépôt d'espèces：verser du liquide sur un compte,3,33,30,0,3,33,0,0,0,32,2,0.95455
+0.1.2,fr-FR,Dépôt d'espèces：verser du liquide sur un compte,3,33,30,0,3,33,0,0,0,32,2,0.95455
+0.1.1,fr-FR,Prélèvements：mandats de débit automatique,3,36,31,0,5,36,0,0,0,35,4,0.93056
+0.1.2,fr-FR,Prélèvements：mandats de débit automatique,3,36,33,0,3,36,0,0,0,36,3,0.95833
+0.1.1,fr-FR,Blocage de carte：suspendre les paiements par carte,3,25,15,0,10,25,1,0,0,25,10,0.78
+0.1.2,fr-FR,Blocage de carte：suspendre les paiements par carte,3,25,17,0,8,25,1,0,0,24,7,0.82
+0.1.1,fr-FR,Paiements importants：autoriser une transaction de montant élevé,3,36,23,1,12,36,1,0,0,31,8,0.80556
+0.1.2,fr-FR,Paiements importants：autoriser une transaction de montant élevé,3,36,15,0,21,36,2,0,0,32,17,0.68056
+0.1.1,fr-FR,Compte joint：ouvrir un compte à plusieurs,3,38,25,0,13,38,1,0,0,33,8,0.81579
+0.1.2,fr-FR,Compte joint：ouvrir un compte à plusieurs,3,38,29,0,9,38,1,0,0,37,8,0.86842
+0.1.1,fr-FR,Historique récent：consulter les dernières opérations,3,35,19,0,16,35,0,0,0,29,10,0.77143
+0.1.2,fr-FR,Historique récent：consulter les dernières opérations,3,35,15,0,20,35,0,0,0,29,14,0.71429
+0.1.1,fr-FR,Règlement de facture：payer une somme facturée,3,30,29,0,1,30,0,0,0,29,0,0.98333
+0.1.2,fr-FR,Règlement de facture：payer une somme facturée,3,30,28,0,2,30,0,0,0,29,1,0.96667
+0.1.1,de-DE,Karte im Ausland：auf Reisen bezahlen und Geld abheben,0,47,27,1,19,47,3,0,0,41,14,0.75532
+0.1.2,de-DE,Karte im Ausland：auf Reisen bezahlen und Geld abheben,0,47,24,2,21,47,4,0,0,36,12,0.71277
+0.1.1,de-DE,Kontaktdaten：Postanschrift nach einem Umzug ändern,0,44,26,0,18,44,0,0,0,43,17,0.79545
+0.1.2,de-DE,Kontaktdaten：Postanschrift nach einem Umzug ändern,0,44,30,0,14,44,0,0,0,41,11,0.84091
+0.1.1,de-DE,App-Störung：Banking-App stürzt ab oder Anmeldung schlägt fehl,0,27,0,1,26,27,2,0,0,13,13,0.46296
+0.1.2,de-DE,App-Störung：Banking-App stürzt ab oder Anmeldung schlägt fehl,0,27,1,4,22,27,10,0,0,5,4,0.33333
+0.1.1,de-DE,Abhebelimit：tägliche Bargeldgrenze am Automaten,0,47,4,2,41,47,4,0,0,23,19,0.5
+0.1.2,de-DE,Abhebelimit：tägliche Bargeldgrenze am Automaten,0,47,0,0,47,47,1,0,0,9,9,0.48936
+0.1.1,de-DE,Kontostand：verfügbares Guthaben prüfen,0,42,2,0,40,42,2,0,0,33,31,0.5
+0.1.2,de-DE,Kontostand：verfügbares Guthaben prüfen,0,42,15,0,27,42,2,0,0,41,26,0.65476
+0.1.1,de-DE,Firmenkredit：Finanzierung für ein Unternehmen beantragen,0,39,26,0,13,39,0,0,0,37,11,0.83333
+0.1.2,de-DE,Firmenkredit：Finanzierung für ein Unternehmen beantragen,0,39,26,0,13,39,0,0,0,34,8,0.83333
+0.1.1,de-DE,Kartenproblem：Zahlungskarte funktioniert nicht,0,41,23,0,18,41,0,0,0,35,12,0.78049
+0.1.2,de-DE,Kartenproblem：Zahlungskarte funktioniert nicht,0,41,30,0,11,41,4,0,0,39,9,0.81707
+0.1.1,de-DE,Bareinzahlung：Bargeld auf das Konto einzahlen,0,37,21,0,16,37,1,0,0,35,14,0.77027
+0.1.2,de-DE,Bareinzahlung：Bargeld auf das Konto einzahlen,0,37,18,1,18,37,1,0,0,31,13,0.72973
+0.1.1,de-DE,Lastschriften：automatische Abbuchungen verwalten,0,34,2,0,32,34,0,0,0,22,20,0.52941
+0.1.2,de-DE,Lastschriften：automatische Abbuchungen verwalten,0,34,2,0,32,34,0,0,0,23,21,0.52941
+0.1.1,de-DE,Karte sperren：Zahlungen vorübergehend blockieren,0,41,0,1,40,41,1,0,0,31,31,0.4878
+0.1.2,de-DE,Karte sperren：Zahlungen vorübergehend blockieren,0,41,19,1,21,41,4,0,0,35,16,0.68293
+0.1.1,de-DE,Großbeträge：eine ungewöhnlich hohe Zahlung freigeben,0,34,0,0,34,34,0,0,0,11,11,0.5
+0.1.2,de-DE,Großbeträge：eine ungewöhnlich hohe Zahlung freigeben,0,34,1,0,33,34,1,0,0,8,7,0.5
+0.1.1,de-DE,Gemeinschaftskonto：ein Konto mit einer zweiten Person eröffnen,0,45,26,0,19,45,0,0,0,42,16,0.78889
+0.1.2,de-DE,Gemeinschaftskonto：ein Konto mit einer zweiten Person eröffnen,0,45,35,0,10,45,0,0,0,45,10,0.88889
+0.1.1,de-DE,Kontobewegungen：die letzten Umsätze prüfen,0,35,4,0,31,35,0,0,0,14,10,0.55714
+0.1.2,de-DE,Kontobewegungen：die letzten Umsätze prüfen,0,35,3,0,32,35,0,0,0,19,16,0.54286
+0.1.1,de-DE,Rechnungen bezahlen：offene Forderungen begleichen,0,39,22,0,17,39,0,0,0,36,14,0.78205
+0.1.2,de-DE,Rechnungen bezahlen：offene Forderungen begleichen,0,39,25,0,14,39,0,0,0,36,11,0.82051
+0.1.1,de-DE,Karte im Ausland：auf Reisen bezahlen und Geld abheben,3,47,33,0,14,47,3,0,0,40,7,0.81915
+0.1.2,de-DE,Karte im Ausland：auf Reisen bezahlen und Geld abheben,3,47,31,2,14,47,4,0,0,38,7,0.78723
+0.1.1,de-DE,Kontaktdaten：Postanschrift nach einem Umzug ändern,3,44,41,0,3,44,0,0,0,44,3,0.96591
+0.1.2,de-DE,Kontaktdaten：Postanschrift nach einem Umzug ändern,3,44,41,0,3,44,0,0,0,44,3,0.96591
+0.1.1,de-DE,App-Störung：Banking-App stürzt ab oder Anmeldung schlägt fehl,3,27,6,0,21,27,4,0,0,21,15,0.53704
+0.1.2,de-DE,App-Störung：Banking-App stürzt ab oder Anmeldung schlägt fehl,3,27,2,1,24,27,8,0,0,18,16,0.38889
+0.1.1,de-DE,Abhebelimit：tägliche Bargeldgrenze am Automaten,3,47,41,0,6,47,17,0,0,46,5,0.75532
+0.1.2,de-DE,Abhebelimit：tägliche Bargeldgrenze am Automaten,3,47,22,0,25,47,21,0,0,44,22,0.51064
+0.1.1,de-DE,Kontostand：verfügbares Guthaben prüfen,3,42,34,2,6,42,4,0,0,39,5,0.85714
+0.1.2,de-DE,Kontostand：verfügbares Guthaben prüfen,3,42,35,0,7,42,3,0,0,41,6,0.88095
+0.1.1,de-DE,Firmenkredit：Finanzierung für ein Unternehmen beantragen,3,39,29,0,10,39,0,0,0,38,9,0.87179
+0.1.2,de-DE,Firmenkredit：Finanzierung für ein Unternehmen beantragen,3,39,26,0,13,39,0,0,0,37,11,0.83333
+0.1.1,de-DE,Kartenproblem：Zahlungskarte funktioniert nicht,3,41,26,0,15,41,1,0,0,37,11,0.80488
+0.1.2,de-DE,Kartenproblem：Zahlungskarte funktioniert nicht,3,41,29,0,12,41,2,0,0,41,12,0.82927
+0.1.1,de-DE,Bareinzahlung：Bargeld auf das Konto einzahlen,3,37,33,1,3,37,8,0,0,36,3,0.83784
+0.1.2,de-DE,Bareinzahlung：Bargeld auf das Konto einzahlen,3,37,32,0,5,37,5,0,0,34,2,0.86486
+0.1.1,de-DE,Lastschriften：automatische Abbuchungen verwalten,3,34,15,2,17,34,2,0,0,28,13,0.69118
+0.1.2,de-DE,Lastschriften：automatische Abbuchungen verwalten,3,34,15,0,19,34,1,0,0,31,16,0.70588
+0.1.1,de-DE,Karte sperren：Zahlungen vorübergehend blockieren,3,41,25,1,15,41,2,0,0,39,14,0.78049
+0.1.2,de-DE,Karte sperren：Zahlungen vorübergehend blockieren,3,41,34,2,5,41,6,0,0,39,5,0.84146
+0.1.1,de-DE,Großbeträge：eine ungewöhnlich hohe Zahlung freigeben,3,34,18,1,15,34,2,0,0,31,13,0.73529
+0.1.2,de-DE,Großbeträge：eine ungewöhnlich hohe Zahlung freigeben,3,34,12,2,20,34,2,0,0,28,16,0.64706
+0.1.1,de-DE,Gemeinschaftskonto：ein Konto mit einer zweiten Person eröffnen,3,45,33,0,12,45,0,0,0,45,12,0.86667
+0.1.2,de-DE,Gemeinschaftskonto：ein Konto mit einer zweiten Person eröffnen,3,45,40,0,5,45,0,0,0,45,5,0.94444
+0.1.1,de-DE,Kontobewegungen：die letzten Umsätze prüfen,3,35,2,0,33,35,0,0,0,19,17,0.52857
+0.1.2,de-DE,Kontobewegungen：die letzten Umsätze prüfen,3,35,1,0,34,35,0,0,0,13,12,0.51429
+0.1.1,de-DE,Rechnungen bezahlen：offene Forderungen begleichen,3,39,34,0,5,39,0,0,0,36,2,0.9359
+0.1.2,de-DE,Rechnungen bezahlen：offene Forderungen begleichen,3,39,34,0,5,39,0,0,0,36,2,0.9359
